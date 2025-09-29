@@ -19,3 +19,17 @@ public class Main {
         
     }
 }
+/* 
+un database è un insieme di archivi in 
+relazione tra loro, organizzati per essere
+facilmente consultabili da più utenti contemporaneamente
+
+un archivio è un inseme di record(registrazioni)
+un record è un insieme di campi
+un file è un contenitore di byte
+i file vivono dentro le memorie di massa
+
+i file csv permettono di mettere un archivio dentro un file di testo
+
+SQL è un linguaggio per interrogare database di tipo relazionale
+ */
